@@ -1,0 +1,1 @@
+1|https://github.com/edcilm2021/eternalrose/releases/download/launcher-1/EternalRoseLauncher.exe|a790ea6196c43241d8a0de7ac52353ae618cb511bab134c12e93d2c4462416f6
